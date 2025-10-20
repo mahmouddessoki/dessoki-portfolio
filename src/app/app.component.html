@@ -1,0 +1,18 @@
+@if(isLoading) {
+<div class="loader-container">
+  <span class="loader"></span>
+</div>
+} @else {
+<div class="layout">
+  <div class="sidebar shadow-md">
+    <app-sidebar></app-sidebar>
+  </div>
+  <div class="content flex justify-center items-center">
+    <!-- <app-changelang></app-changelang> -->
+    <div class="container flex justify-center items-center">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
+
+}
